@@ -98,29 +98,26 @@ git push
 
 ## Screenshots
 
-**1. The code in `lab3/main.tf`**
-![main.tf](../assets/screenshots/lab3/01-code.png)
+**1. The code (encryption rule) and `init`, `fmt`, `validate`**
+![The code (encryption rule) and `init`](../assets/screenshots/lab3/01-code-and-init.png)
 
 **2. `terraform plan`: 5 to add**
-![plan](../assets/screenshots/lab3/02-plan.png)
+![`terraform plan`: 5 to add](../assets/screenshots/lab3/02-plan.png)
 
 **3. `terraform apply`: 5 added**
-![apply](../assets/screenshots/lab3/03-apply.png)
+![`terraform apply`: 5 added](../assets/screenshots/lab3/03-apply.png)
 
-**4. S3 bucket versioning: Enabled**
-![versioning](../assets/screenshots/lab3/04-s3-versioning.png)
+**4. The state bucket `jhansi-tf-state-0214` in S3 (account number hidden)**
+![The state bucket `jhansi-tf-state-0214` ](../assets/screenshots/lab3/04-s3-bucket-list.png)
 
-**5. S3 bucket encryption: AES256**
-![encryption](../assets/screenshots/lab3/05-s3-encryption.png)
+**5. Bucket properties: versioning is enabled (account number hidden)**
+![Bucket properties: versioning is enabled](../assets/screenshots/lab3/05-s3-versioning.png)
 
-**6. S3 bucket public access: blocked**
-![public access block](../assets/screenshots/lab3/06-s3-public-access-block.png)
+**6. DynamoDB table `terraform-locks` is Active (account number hidden)**
+![DynamoDB table `terraform-locks` is Acti](../assets/screenshots/lab3/06-dynamodb-table.png)
 
-**7. DynamoDB table `terraform-locks`**
-![DynamoDB](../assets/screenshots/lab3/07-dynamodb-table.png)
-
-**8. The `lab3` folder on GitHub**
-![GitHub lab3](../assets/screenshots/lab3/08-github-lab3.png)
+**7. `git commit` and `git push` for Lab 3**
+![`git commit` and `git push` for Lab 3](../assets/screenshots/lab3/07-git-commit-push.png)
 
 ## Explanation
 

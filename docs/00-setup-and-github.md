@@ -80,29 +80,29 @@ git push -u origin main
 
 ## Screenshots
 
-**1. Create the IAM user `terraform-user`**
-![Create IAM user](../assets/screenshots/setup/01-iam-create-user.png)
+**1. Create the IAM user `terraform-user` (account number hidden)**
+![Create the IAM user `terraform-user` (ac](../assets/screenshots/setup/01-iam-create-user.png)
 
-**2. Install history: the Terraform install with `noble`**
-![Install history](../assets/screenshots/setup/02-install-history.png)
+**2. Terraform and AWS CLI installed, and the `aws configure --profile terraform` commands**
+![Terraform and AWS CLI installed](../assets/screenshots/setup/02-install-history.png)
 
-**3. Without the profile it fails, with the profile it works**
-![Profile error and fix](../assets/screenshots/setup/03-profile-error-and-fix.png)
+**3. "No credentials" error, then fixed with `export AWS_PROFILE=terraform` (IDs hidden)**
+!["No credentials" error](../assets/screenshots/setup/03-profile-error-and-fix.png)
 
-**4. VS Code opened from WSL, identity shows `terraform-user`**
-![VS Code in WSL](../assets/screenshots/setup/04-vscode-wsl-identity.png)
+**4. VS Code opened from Ubuntu WSL and the identity check (IDs hidden)**
+![VS Code opened from Ubuntu WSL and the i](../assets/screenshots/setup/04-vscode-wsl-identity.png)
 
-**5. The `.gitignore` file and `git init`**
-![gitignore and git init](../assets/screenshots/setup/05-gitignore-and-git-init.png)
+**5. Git name, `git init` and the GitHub remote (email hidden)**
+![Git name](../assets/screenshots/setup/05-git-config-and-init.png)
 
-**6. First commit `d07fb23`**
-![First commit](../assets/screenshots/setup/06-first-commit.png)
+**6. First commit with the `.gitignore` file**
+![First commit with the `.gitignore` file](../assets/screenshots/setup/06-first-commit.png)
 
-**7. First push to GitHub**
-![First push](../assets/screenshots/setup/07-first-push.png)
+**7. First `git push` to GitHub**
+![First `git push` to GitHub](../assets/screenshots/setup/07-first-push.png)
 
-**8. The repo on GitHub with the first commit**
-![GitHub first commit](../assets/screenshots/setup/08-github-first-commit.png)
+**8. GitHub shows the first commit**
+![GitHub shows the first commit](../assets/screenshots/setup/08-github-first-commit.png)
 
 ## Explanation
 

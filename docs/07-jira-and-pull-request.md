@@ -54,29 +54,14 @@ The pull was a fast-forward from `0b8f46a` to `df32386`.
 
 ## Screenshots
 
-**1. The Epic MDP-26 on the Jira board**
-![Epic](../assets/screenshots/jira/01-epic-mdp-26.png)
+**1. Create the branch, commit and push (README Jira section)**
+![Create the branch](../assets/screenshots/jira/01-branch-commit-push.png)
 
-**2. The Kanban board with the tasks**
-![Board](../assets/screenshots/jira/02-kanban-board.png)
+**2. `git checkout main` and `git pull` after the merge**
+![`git checkout main` and `git pull` after](../assets/screenshots/jira/02-after-merge-pull.png)
 
-**3. A task with its In Progress and Done comments**
-![Task comments](../assets/screenshots/jira/03-task-comments.png)
-
-**4. Create the branch, commit `de5bf82` and push**
-![Branch commit push](../assets/screenshots/jira/04-branch-commit-push.png)
-
-**5. The Development panel in Jira shows the branch and the commit**
-![Jira development panel](../assets/screenshots/jira/05-jira-development-panel.png)
-
-**6. Pull request #1 merged on GitHub**
-![Pull request merged](../assets/screenshots/jira/06-pull-request-merged.png)
-
-**7. `git checkout main` and `git pull` after the merge**
-![After merge](../assets/screenshots/jira/07-after-merge-pull.png)
-
-**8. `main` on GitHub: merge commit `df32386`, 10 commits**
-![GitHub main](../assets/screenshots/jira/08-github-main-after-merge.png)
+**3. `main` on GitHub after the merge: 10 commits**
+![`main` on GitHub after the merge: 10 com](../assets/screenshots/jira/03-github-main-after-merge.png)
 
 ## Explanation
 

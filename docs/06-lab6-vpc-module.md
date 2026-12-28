@@ -206,41 +206,47 @@ git push
 
 ## Screenshots
 
-**1. `terraform init` in dev: the new module is installed**
-![init modules](../assets/screenshots/lab6/01-init-modules.png)
+**1. `terraform init` installs the new module (IDs hidden)**
+![`terraform init` installs the new module](../assets/screenshots/lab6/01-init-modules.png)
 
-**2. `fmt`, `validate` and `plan`: 18 to add**
-![plan 18](../assets/screenshots/lab6/02-validate-plan-18.png)
+**2. `fmt`, `validate` and the start of `plan`**
+![`fmt`](../assets/screenshots/lab6/02-validate-plan.png)
 
-**3. `terraform apply`: 18 added, with the outputs**
-![apply 18](../assets/screenshots/lab6/03-apply-complete-18.png)
+**3. `terraform plan`: 18 to add**
+![`terraform plan`: 18 to add](../assets/screenshots/lab6/03-plan-18.png)
 
-**4. Your VPCs: `dev-vpc` is Available**
-![console VPC](../assets/screenshots/lab6/04-console-vpc.png)
+**4. `terraform apply`: 18 added, with the `vpc_id` output**
+![`terraform apply`: 18 added](../assets/screenshots/lab6/04-apply-complete-18.png)
 
-**5. VPC details: CIDR `10.0.0.0/16`, DNS enabled**
-![VPC details](../assets/screenshots/lab6/05-console-vpc-details.png)
+**5. Your VPCs: `dev-vpc` is Available (account number hidden)**
+![Your VPCs: `dev-vpc` is Available (accou](../assets/screenshots/lab6/05-console-vpc.png)
 
-**6. Resource map: 6 subnets in 3 availability zones**
-![resource map](../assets/screenshots/lab6/06-console-resource-map.png)
+**6. VPC details: CIDR `10.0.0.0/16`, DNS enabled (owner ID hidden)**
+![VPC details: CIDR `10.0.0.0/16`](../assets/screenshots/lab6/06-console-vpc-details.png)
 
-**7. Internet gateway `dev-igw` is attached**
-![IGW](../assets/screenshots/lab6/07-console-igw.png)
+**7. Resource map: 6 subnets in 3 availability zones**
+![Resource map: 6 subnets in 3 availabilit](../assets/screenshots/lab6/07-console-resource-map.png)
 
-**8. Route tables: `dev-public-rt` and `dev-private-rt`**
-![route tables](../assets/screenshots/lab6/08-console-route-tables.png)
+**8. Resource map: route tables and gateways**
+![Resource map: route tables and gateways](../assets/screenshots/lab6/08-console-resource-map-routes.png)
 
-**9. Subnets in the dev VPC**
-![subnets](../assets/screenshots/lab6/09-console-subnets.png)
+**9. Internet gateway `dev-igw` is attached**
+![Internet gateway `dev-igw` is attached](../assets/screenshots/lab6/09-console-igw.png)
 
-**10. `terraform destroy`: 18 destroyed**
-![destroy 18](../assets/screenshots/lab6/10-destroy-18.png)
+**10. Route tables: `dev-public-rt` and `dev-private-rt`**
+![Route tables: `dev-public-rt` and `dev-p](../assets/screenshots/lab6/10-console-route-tables.png)
 
-**11. `git commit` and `git push`**
-![git push](../assets/screenshots/lab6/11-git-push.png)
+**11. Subnets in the dev VPC**
+![Subnets in the dev VPC](../assets/screenshots/lab6/11-console-subnets.png)
 
-**12. The `modules/vpc` folder on GitHub**
-![GitHub modules vpc](../assets/screenshots/lab6/12-github-modules-vpc.png)
+**12. `terraform destroy`: 18 destroyed**
+![`terraform destroy`: 18 destroyed](../assets/screenshots/lab6/12-destroy-18.png)
+
+**13. `git commit` and `git push` for Lab 6**
+![`git commit` and `git push` for Lab 6](../assets/screenshots/lab6/13-git-commit-push.png)
+
+**14. The `modules/vpc` folder on GitHub**
+![The `modules/vpc` folder on GitHub](../assets/screenshots/lab6/14-github-modules-vpc.png)
 
 ## Explanation
 

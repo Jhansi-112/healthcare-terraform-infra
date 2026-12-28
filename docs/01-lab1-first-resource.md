@@ -76,26 +76,26 @@ git push
 
 ## Screenshots
 
-**1. The code in `lab1/main.tf`**
-![main.tf](../assets/screenshots/lab1/01-main-tf.png)
+**1. The code in `lab1/main.tf` and the start of `terraform plan`**
+![The code in `lab1/main.tf` and the start](../assets/screenshots/lab1/01-main-tf.png)
 
-**2. `terraform init`**
-![init](../assets/screenshots/lab1/02-init.png)
+**2. `terraform init` and `terraform validate`**
+![`terraform init` and `terraform validate](../assets/screenshots/lab1/02-init.png)
 
 **3. `terraform plan`: 1 to add**
-![plan](../assets/screenshots/lab1/03-plan.png)
+![`terraform plan`: 1 to add](../assets/screenshots/lab1/03-plan.png)
 
-**4. `terraform apply`: 1 added**
-![apply](../assets/screenshots/lab1/04-apply.png)
+**4. `terraform apply`: 1 added, then `terraform state list`**
+![`terraform apply`: 1 added](../assets/screenshots/lab1/04-apply.png)
 
-**5. The bucket in the S3 console**
-![S3 console](../assets/screenshots/lab1/05-s3-console.png)
+**5. The bucket in the S3 console (account number hidden)**
+![The bucket in the S3 console (account nu](../assets/screenshots/lab1/05-s3-console.png)
 
-**6. `terraform destroy`: 1 destroyed**
-![destroy](../assets/screenshots/lab1/06-destroy.png)
+**6. `terraform destroy`: the bucket is removed**
+![`terraform destroy`: the bucket is remov](../assets/screenshots/lab1/06-destroy.png)
 
 **7. The `lab1` folder on GitHub**
-![GitHub lab1](../assets/screenshots/lab1/07-github-lab1.png)
+![The `lab1` folder on GitHub](../assets/screenshots/lab1/07-github-lab1.png)
 
 ## Explanation
 

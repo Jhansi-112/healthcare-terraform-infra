@@ -124,26 +124,26 @@ The `.tfvars` files do not show in `git status`. `.gitignore` blocks them, which
 
 ## Screenshots
 
-**1. Make the folders, copy, `sed`, and `grep key` showing 3 different keys**
-![folders and keys](../assets/screenshots/lab5/01-mkdir-cp-sed-grep.png)
+**1. Make the folders, copy the files, and `grep key` shows three different keys**
+![Make the folders](../assets/screenshots/lab5/01-mkdir-cp-sed-grep.png)
 
-**2. `terraform init` in dev: backend configured**
-![init dev](../assets/screenshots/lab5/02-init-dev.png)
+**2. `terraform init` in `dev`: backend configured**
+![`terraform init` in `dev`: backend confi](../assets/screenshots/lab5/02-init-dev.png)
 
-**3. `terraform apply` with 0 added and the environment output**
-![apply](../assets/screenshots/lab5/03-apply-zero-added.png)
+**3. `terraform apply`: 0 added and the environment output**
+![`terraform apply`: 0 added and the envir](../assets/screenshots/lab5/03-apply-zero-added.png)
 
 **4. `aws s3 ls`: four state files**
-![s3 ls](../assets/screenshots/lab5/04-s3-ls-state-files.png)
+![`aws s3 ls`: four state files](../assets/screenshots/lab5/04-s3-ls-state-files.png)
 
-**5. The state bucket folders in the S3 console**
-![S3 console](../assets/screenshots/lab5/05-s3-console-folders.png)
+**5. The state bucket folders in the S3 console (account number hidden)**
+![The state bucket folders in the S3 conso](../assets/screenshots/lab5/05-s3-console-folders.png)
 
-**6. `git commit` and `git push`**
-![git push](../assets/screenshots/lab5/06-git-push.png)
+**6. `git commit` and `git push` for Lab 5**
+![`git commit` and `git push` for Lab 5](../assets/screenshots/lab5/06-git-push.png)
 
 **7. The `envs` folder on GitHub**
-![GitHub envs](../assets/screenshots/lab5/07-github-envs.png)
+![The `envs` folder on GitHub](../assets/screenshots/lab5/07-github-envs.png)
 
 ## Explanation
 

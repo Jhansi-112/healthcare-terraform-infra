@@ -98,32 +98,26 @@ git push
 
 ## Screenshots
 
-**1. The 5 files in the `lab2` folder**
-![Five files](../assets/screenshots/lab2/01-explorer-five-files.png)
+**1. The five files in `lab2` and `terraform init`**
+![The five files in `lab2` and `terraform ](../assets/screenshots/lab2/01-explorer-five-files.png)
 
-**2. Code of `provider.tf` and `variables.tf`**
-![provider and variables](../assets/screenshots/lab2/02-code-provider-variables.png)
+**2. `terraform init`, `fmt` and `validate`: configuration is valid**
+![`terraform init`](../assets/screenshots/lab2/02-init-validate.png)
 
-**3. Code of `main.tf`, `outputs.tf` and `terraform.tfvars`**
-![main outputs tfvars](../assets/screenshots/lab2/03-code-main-outputs-tfvars.png)
+**3. `terraform plan`: 1 to add**
+![`terraform plan`: 1 to add](../assets/screenshots/lab2/03-plan.png)
 
-**4. `init` and `validate`**
-![init and validate](../assets/screenshots/lab2/04-init-validate.png)
+**4. `terraform apply`: 1 added, with the `bucket_arn` output**
+![`terraform apply`: 1 added](../assets/screenshots/lab2/04-apply-output.png)
 
-**5. `terraform plan`**
-![plan](../assets/screenshots/lab2/05-plan.png)
+**5. The lab2 bucket in the S3 console (account number hidden)**
+![The lab2 bucket in the S3 console (accou](../assets/screenshots/lab2/05-s3-console.png)
 
-**6. `terraform apply` with the `bucket_arn` output**
-![apply](../assets/screenshots/lab2/06-apply-output.png)
+**6. `terraform destroy`: 1 destroyed**
+![`terraform destroy`: 1 destroyed](../assets/screenshots/lab2/06-destroy.png)
 
-**7. The bucket in the S3 console**
-![S3 console](../assets/screenshots/lab2/07-s3-console.png)
-
-**8. `terraform destroy`**
-![destroy](../assets/screenshots/lab2/08-destroy.png)
-
-**9. The `lab2` folder on GitHub**
-![GitHub lab2](../assets/screenshots/lab2/09-github-lab2.png)
+**7. `git commit` and `git push` for Lab 2**
+![`git commit` and `git push` for Lab 2](../assets/screenshots/lab2/07-git-commit-push.png)
 
 ## Explanation
 

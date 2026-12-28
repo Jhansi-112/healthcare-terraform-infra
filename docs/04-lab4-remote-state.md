@@ -72,20 +72,29 @@ Only `lab3/main.tf` should show as changed.
 
 ## Screenshots
 
-**1. The backend block in `lab3/main.tf`**
-![backend block](../assets/screenshots/lab4/01-backend-block.png)
+**1. The `backend "s3"` block in `lab3/main.tf`**
+![The `backend "s3"` block in `lab3/main.t](../assets/screenshots/lab4/01-backend-block.png)
 
-**2. `terraform init -migrate-state` and the `yes` question**
-![migrate state](../assets/screenshots/lab4/02-migrate-state.png)
+**2. `terraform init -migrate-state` asks to copy the state**
+![`terraform init -migrate-state` asks to ](../assets/screenshots/lab4/02-migrate-state.png)
 
-**3. The state file in S3 under `lab3/`**
-![S3 state](../assets/screenshots/lab4/03-s3-lab3-state.png)
+**3. The backend is configured**
+![The backend is configured](../assets/screenshots/lab4/03-migrate-success.png)
 
-**4. `state list` and `plan`: No changes**
-![plan no changes](../assets/screenshots/lab4/04-plan-no-changes.png)
+**4. The `lab3/` folder in the state bucket (account number hidden)**
+![The `lab3/` folder in the state bucket (](../assets/screenshots/lab4/04-s3-lab3-state.png)
 
-**5. The commit on GitHub**
-![GitHub commit](../assets/screenshots/lab4/05-github-commit.png)
+**5. `aws s3 ls` shows the state file, and `terraform state list`**
+![`aws s3 ls` shows the state file](../assets/screenshots/lab4/05-s3-ls-and-state-list.png)
+
+**6. `terraform plan`: No changes**
+![`terraform plan`: No changes](../assets/screenshots/lab4/06-plan-no-changes.png)
+
+**7. `git commit` and `git push` for Lab 4**
+![`git commit` and `git push` for Lab 4](../assets/screenshots/lab4/07-git-commit-push.png)
+
+**8. The commit on GitHub**
+![The commit on GitHub](../assets/screenshots/lab4/08-github-commit.png)
 
 ## Explanation
 
