@@ -89,7 +89,7 @@ P, O, G, B, K = "#8b5cf6", "#ff9900", "#22c55e", "#38bdf8", "#64748b"
 def banner():
     s = Svg("banner", 170)
     s.parts.append('<text x="400" y="70" text-anchor="middle" style="font-size:26px;font-weight:800;fill:#fff">Healthcare Infrastructure on AWS with Terraform</text>')
-    s.parts.append('<text class="s" x="400" y="98" text-anchor="middle" style="font-size:14px">Project 5 · Infrastructure as Code Foundations with Terraform · ap-south-1</text>')
+    s.parts.append('<text class="s" x="400" y="98" text-anchor="middle" style="font-size:14px">Infrastructure as Code Foundations with Terraform · ap-south-1</text>')
     s.arrow([(120, 135), (680, 135)], dur=5)
     s.text(400, 158, "Terraform · AWS S3 · DynamoDB · VPC · GitHub", "n")
     s.save()

@@ -10,7 +10,6 @@
 
 # Healthcare Infrastructure on AWS with Terraform
 
-**Project 5: Infrastructure as Code Foundations with Terraform.**
 I built the AWS network for a healthcare application as code. It is stored in Git and built with Terraform. This page walks through every step in order, with the code, screenshots and a diagram for each step. Just scroll down.
 
 ## Architecture
@@ -1203,7 +1202,3 @@ Run this the same day. The NAT Gateway is not free. The state bucket and the loc
 - Why state must be remote and locked
 - Why each environment has its own state
 - How `count` and modules build a network without copy-paste
-
-## Next steps
-
-EC2, load balancer, Auto Scaling Group, RDS, S3, IAM and EKS, added one module at a time.
