@@ -91,7 +91,7 @@ def banner():
     s.parts.append('<text x="400" y="70" text-anchor="middle" style="font-size:26px;font-weight:800;fill:#fff">Healthcare Infrastructure on AWS with Terraform</text>')
     s.parts.append('<text class="s" x="400" y="98" text-anchor="middle" style="font-size:14px">Project 5 · Infrastructure as Code Foundations with Terraform · ap-south-1</text>')
     s.arrow([(120, 135), (680, 135)], dur=5)
-    s.text(400, 158, "Terraform · AWS S3 · DynamoDB · VPC · GitHub · Jira", "n")
+    s.text(400, 158, "Terraform · AWS S3 · DynamoDB · VPC · GitHub", "n")
     s.save()
 
 
@@ -99,9 +99,7 @@ def overall():
     s = Svg("overall", 490, "Architecture · the whole project")
     s.box(20, 50, 160, 70, "WSL + VS Code", ["you write .tf code"], B)
     s.box(240, 50, 210, 70, "GitHub repo", ["healthcare-terraform-infra", "code only, no state files"], G)
-    s.box(510, 50, 200, 70, "Jira · MDP-26", ["Epic + 11 tasks", "branch → PR #1 → merge"], "#2684ff")
     s.arrow([(180, 85), (240, 85)]); s.text(210, 76, "git push", "s")
-    s.arrow([(450, 85), (510, 85)]); s.text(480, 76, "ticket ID", "s")
     s.box(20, 170, 160, 78, "Terraform", ["init · plan · apply", "provider ~> 5.0"], P)
     s.arrow([(100, 120), (100, 170)])
     s.frame(230, 150, 550, 320, "AWS · ap-south-1 (Mumbai)")
@@ -235,28 +233,10 @@ def lab6():
     s.save()
 
 
-def jira():
-    s = Svg("jira", 300, "Jira + Git workflow · MDP-26")
-    xs = [12, 172, 332, 492, 652]
-    boxes = [("Epic MDP-26", ["Healthcare Infra", "on AWS + Terraform", "11 tasks"], "#2684ff"),
-             ("Branch", ["MDP-26-healthcare-", "infra-on-aws-with-", "terraform"], G),
-             ("Commit", ["de5bf82", "MDP-26: add Jira", "tracking section", "to README"], G),
-             ("Pull request", ["#1 · merged", "MDP-26: add Jira", "tracking section", "to README"], G),
-             ("main", ["df32386", "merge of PR #1", "10 commits"], P)]
-    for i, (t, sub, c) in enumerate(boxes):
-        s.box(xs[i], 50, 136, 104, t, sub, c, delay=i * .4)
-        if i < 4:
-            s.arrow([(xs[i] + 136, 102), (xs[i + 1], 102)], dur=1.2)
-    s.text(400, 190, "Kanban board (project MDP): same 3 moves for every task", "n")
-    for i, (t, sub) in enumerate([("To Do", "ticket created"), ("In Progress", "comment: started"), ("Done", "comment: done + commit link")]):
-        s.box(40 + 255 * i, 205, 210, 70, t, [sub], "#2684ff", delay=i * .4)
-        if i < 2:
-            s.arrow([(250 + 255 * i, 240), (295 + 255 * i, 240)], dur=1.2)
-    s.save()
 
 
-for fn in (banner, overall, setup, lab1, lab2, lab3, lab4, lab5, lab6, jira):
+for fn in (banner, overall, setup, lab1, lab2, lab3, lab4, lab5, lab6):
     fn()
-print("Done. Wrote 10 diagrams to", OUT)
+print("Done. Wrote 9 diagrams to", OUT)
 for w in WARN:
     print("WARNING:", w)
