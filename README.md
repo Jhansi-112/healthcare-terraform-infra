@@ -71,7 +71,7 @@ healthcare-terraform-infra/
 | Lab 5 | Three separate state files in S3: `dev/`, `qa/`, `prod/` |
 | Lab 6 plan and apply | 18 to add, 18 added |
 | Lab 6 destroy | 18 destroyed the same day, so the NAT Gateway stopped costing money |
-| Git history | 10 commits for the project work (pull request #1 merged), then this portfolio commit |
+| Git history | 10 commits for the project work (pull request #1 merged), then the portfolio commits |
 
 ## How state is stored
 
