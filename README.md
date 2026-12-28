@@ -1161,6 +1161,7 @@ healthcare-terraform-infra/
 ```bash
 export AWS_PROFILE=terraform
 cd envs/dev
+cp terraform.tfvars.example terraform.tfvars
 terraform init
 terraform fmt -recursive
 terraform validate
