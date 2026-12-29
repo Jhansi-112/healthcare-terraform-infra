@@ -1,1 +1,4 @@
-tools/** linguist-vendored
+tools/make_diagrams.py linguist-vendored
+tools/check_images.py linguist-vendored
+tools/make_diagrams.py linguist-detectable=false
+tools/check_images.py linguist-detectable=false
